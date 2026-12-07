@@ -3,7 +3,7 @@ variable "BUN_VERSION" {
 }
 
 variable "ALPINE_VERSION" {
-  default = "3.24"
+  default = "3.25"
 }
 
 variable "REGISTRIES" {
